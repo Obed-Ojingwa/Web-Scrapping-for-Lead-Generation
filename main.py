@@ -3,6 +3,8 @@ Nigeria Company Leads Scraper
 Author: Senior Data Engineer Script
 """
 
+import utils.transport
+import utils.session
 import requests
 from bs4 import BeautifulSoup
 import pandas as pd
